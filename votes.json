@@ -1,8 +1,9 @@
 {
- "rev": 8,
+ "rev": 9,
  "votes": {
   "156kh5v4xxw": 3,
   "Add the loading screen": 1,
-  "Loading screen when starting a level": 1
+  "Loading screen when starting a level": 1,
+  "Game does not start / black screen": 1
  }
 }
