@@ -1,8 +1,9 @@
 {
- "rev": 16,
+ "rev": 17,
  "votes": {
   "156kh5v4xxw": 3,
   "Add the loading screen": 1,
-  "Loading screen when starting a level": 1
+  "Loading screen when starting a level": 1,
+  "Bug description": 1
  }
 }
