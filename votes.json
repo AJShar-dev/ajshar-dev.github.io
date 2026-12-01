@@ -1,8 +1,9 @@
 {
- "rev": 21,
+ "rev": 22,
  "votes": {
   "156kh5v4xxw": 3,
   "Add the loading screen": 2,
-  "Loading screen when starting a level": 1
+  "Loading screen when starting a level": 1,
+  "Add a missing screen from the mockup": 1
  }
 }
