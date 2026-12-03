@@ -1,5 +1,5 @@
 {
- "rev": 24,
+ "rev": 25,
  "votes": {
   "156kh5v4xxw": 3,
   "Add the loading screen": 3,
@@ -8,6 +8,7 @@
   "Add a Cheats button": 1,
   "Replace an icon on a button": 1,
   "Change ribbon text and curve it": 1,
-  "Respect every menu element (frame, buttons, toggles, fonts)": 1
+  "Respect every menu element (frame, buttons, toggles, fonts)": 1,
+  "Match screen to mockup (full)": 1
  }
 }
